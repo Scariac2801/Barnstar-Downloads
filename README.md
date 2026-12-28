@@ -1,1 +1,86 @@
-# Barnstar-Downloads
+# Barnstar
+
+**Build rockets out of grain bins and milk cans, then fly them somewhere.**
+
+![The front page: a rocket on the pad by the grain elevator](pictures/title.jpg)
+
+You run the space program at the Tri-County Grain Co-op, on a farm planet called Loam. The folks who live there are the Stilts. They've got long legs, short wings, and they can't fly a lick, which bugs them more than they let on. So they build rockets.
+
+You bolt one together in the Silo, roll it out to the pad, and find out if it works. It might not. That's fine, there's more grain bins.
+
+**[Download the newest version](https://github.com/Scariac2801/Barnstar-Downloads/releases/latest)** for Steam Deck or Windows.
+
+> **It's early.** This is 0.1.0, the first version anybody can play. It's been through a lot of testing by machine, but it hasn't been played on a real Steam Deck yet, and nobody's played a whole career. Expect rough spots.
+
+## What you can do
+
+- **Build** rockets, planes and rovers from 126 parts. Bad ideas are allowed, and they come apart where you'd expect.
+- **Fly** them by hand, with real orbits. Drop steps, dock two ships, come home hot and hope the shield holds.
+- **Go** to 13 other worlds and moons, land on the ones with ground, and get out and walk around.
+- **Run the co-op:** take jobs, hire a crew, research new parts, do science, and put up bigger buildings.
+- **Or don't.** Sandbox gives you every part and no bills.
+- **Learn it** in five lessons that walk you through building, reaching orbit and getting home.
+
+| | |
+|---|---|
+| ![Climbing away from the co-op](pictures/flying.jpg) | ![In orbit around Loam](pictures/orbit.jpg) |
+| ![Out for a walk on Whit, Loam's moon](pictures/whit.jpg) | ![Building the Moon Wagon in the Silo](pictures/silo.jpg) |
+| ![The co-op grounds](pictures/co-op.jpg) | ![Planning a burn on the map](pictures/map.jpg) |
+
+## Get it
+
+### Steam Deck
+
+1. Go to Desktop Mode: Steam button, **Power**, **Switch to Desktop**.
+2. Download [Barnstar-SteamDeck.zip](https://github.com/Scariac2801/Barnstar-Downloads/releases/latest/download/Barnstar-SteamDeck.zip).
+3. Right-click it, **Extract**, **Extract archive here**.
+4. Open the new Barnstar folder, right-click an empty spot, pick **Open Terminal Here**, and type `bash install-deck.sh`. It doesn't need a password.
+5. In Steam on the desktop: **Games**, **Add a Non-Steam Game**, tick Barnstar, **Add Selected Programs**.
+6. Go back to Gaming Mode. It's in your library under Non-Steam. Leave the compatibility tool off.
+
+The same download works on other 64-bit Linux computers.
+
+### Windows
+
+1. Download [Barnstar-Windows.zip](https://github.com/Scariac2801/Barnstar-Downloads/releases/latest/download/Barnstar-Windows.zip).
+2. Right-click it, **Extract All**, and put it somewhere that's yours, like Documents. Not Program Files, or it can't update itself.
+3. Open the folder and double-click **Barnstar.exe**.
+
+Windows may say it doesn't know who made it, because the game isn't signed. If you're okay with that, it's **More info**, then **Run anyway**.
+
+You'll want Windows 10 or 11 and a graphics card that can do Vulkan or Direct3D 12.
+
+## Updates
+
+The game looks here for a new version when it starts and puts a button on the front page when there's one. It only fetches the parts that changed, checks every piece, and swaps them in with a quick restart. Your saves never get touched. If you'd rather it didn't look, turn that off in **Settings**, **Updates**.
+
+## Buttons
+
+| | Keyboard | Steam Deck |
+|---|---|---|
+| Fire the next step | Space | A |
+| Throttle | Shift and Ctrl, Z full, X off | R2 and L2 |
+| Point the nose | W A S D | Left stick |
+| Roll | Q and E | L1 and R1 |
+| Hold steady | T | B |
+| Map | M | View |
+| Time faster and slower | . and , | D-pad up and down |
+| Quicksave, and go back to it | F5 and F9 | Pause menu |
+
+You can change all of them in **Settings**, **Buttons**.
+
+## If something's off
+
+- **It won't start, or the screen's black:** run it from a terminal with `--rendering-method gl_compatibility` after the name. It looks plainer that way.
+- **It runs slow:** **Settings**, **Picture**, **Easy on the machine**.
+- **It broke:** [open an issue](https://github.com/Scariac2801/Barnstar-Downloads/issues) and say what you were doing. The game's log helps a lot. It's in `~/.local/share/Barnstar/logs` on the Deck and `%APPDATA%\Barnstar\logs` on Windows. Issues are public, so look the log over first: it can have your computer's user name in it.
+
+Saves, settings and mods live in that same Barnstar folder.
+
+## The fine print
+
+Barnstar is an original game. Its name, people, worlds, parts, art, sounds, music and writing were made for it, and it isn't connected to any other game or company. "Barnstar" is a working title, so the name could change.
+
+It's made with the [Godot Engine](https://godotengine.org) and Jolt Physics, and uses three free typefaces: Alfa Slab One, Barlow Semi Condensed and Courier Prime. Their licenses come with the game.
+
+This page only holds the downloads. The code lives somewhere else.
