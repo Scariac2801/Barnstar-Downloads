@@ -10,7 +10,7 @@ You bolt one together in the Silo, roll it out to the pad, and find out if it wo
 
 **[Download the newest version](https://github.com/Scariac2801/Barnstar-Downloads/releases/latest)** for Steam Deck or Windows.
 
-> **It's early.** This is 0.1.0, the first version anybody can play. It's been through a lot of testing by machine, but it hasn't been played on a real Steam Deck yet, and nobody's played a whole career. Expect rough spots.
+> **It's early.** These are the first versions anybody can play. The game's been through a lot of testing by machine, but it hasn't been played on a real Steam Deck yet, and nobody's played a whole career. Expect rough spots.
 
 ## What you can do
 
