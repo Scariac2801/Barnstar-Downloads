@@ -14,6 +14,7 @@ You bolt one together in the Assembly Building, roll it out to the pad, and find
 
 ## What you can do
 
+- **Bring somebody.** Split screen for two: half the screen each, one space program between you. More on that [down here](#two-players).
 - **Build** rockets, planes and rovers from 156 parts. Stretch the tanks, resize the engines, cut wings to any shape, and hang it all on hinges and pistons if you want it to move. Bad ideas are allowed, and they come apart where you'd expect.
 - **Fly** them by hand, with real orbits. Drop steps, dock two ships, come home hot and hope the shield holds.
 - **Or let the autopilot** do it: it climbs to orbit, flies your planned burns, lands and docks. A trip planner works out when to leave and how to get home.
@@ -25,12 +26,32 @@ You bolt one together in the Assembly Building, roll it out to the pad, and find
 - **Skip to the trouble.** Eight missions start you partway into a mess and ask you to fix it.
 - **Learn it** in five lessons that walk you through building, reaching orbit and getting home.
 
+![Split screen: two rockets going up side by side](pictures/split.jpg)
+
 | | |
 |---|---|
 | ![Three engines lit on the way up](pictures/flying.jpg) | ![In orbit around Loam](pictures/orbit.jpg) |
 | ![Out for a walk on Whit, Loam's moon](pictures/whit.jpg) | ![Building a moon rocket in the Assembly Building](pictures/assembly.jpg) |
 | ![A station with its rooms folded out](pictures/station.jpg) | ![Hooked onto an asteroid](pictures/asteroid.jpg) |
 | ![Barnstar Field](pictures/site.jpg) | ![Planning a burn on the map](pictures/map.jpg) |
+
+## Two players
+
+Pick **Split screen** on the front page, in the yard, in the shop or on the pause menu, then press A on a second controller. One of you can play on the keyboard and mouse instead.
+
+![Player 1's building a rocket while player 2's out walking on the moon](pictures/split-far.jpg)
+
+- **It's one place, and you both run it.** Same money, same parts, same crew, same save. It opens fine by yourself later.
+- **Go wherever you want.** One of you can be in the shop while the other's halfway to the moon.
+- **Meet up.** Fly side by side, dock, and ride along on each other's ships. Press the Steady button to take the stick.
+- **Time's shared.** If you're both flying and one of you speeds it up, the other gets asked first: D-pad up to go along, down for not yet. Pausing stops both.
+- **Quit any time** from the pause menu. Whatever you were flying stays where you left it.
+
+Lessons and missions are for one player. On a Steam Deck, hook the second controller up by Bluetooth or USB and give it the same gamepad layout in Steam.
+
+> Split screen's new in 0.4.0. It's been through a lot of testing with pretend controllers, but nobody's sat down with two real ones yet. If it runs slow, try **Settings**, **Picture**, **Easy on the machine**.
+
+![Two ships about to dock](pictures/split-dock.jpg)
 
 ## Get it
 
