@@ -14,18 +14,22 @@ You bolt one together in the Assembly Building, roll it out to the pad, and find
 
 ## What you can do
 
-- **Build** rockets, planes and rovers from 129 parts. Stretch the tanks, resize the engines, cut wings to any shape. Bad ideas are allowed, and they come apart where you'd expect.
+- **Build** rockets, planes and rovers from 156 parts. Stretch the tanks, resize the engines, cut wings to any shape, and hang it all on hinges and pistons if you want it to move. Bad ideas are allowed, and they come apart where you'd expect.
 - **Fly** them by hand, with real orbits. Drop steps, dock two ships, come home hot and hope the shield holds.
 - **Or let the autopilot** do it: it climbs to orbit, flies your planned burns, lands and docks. A trip planner works out when to leave and how to get home.
 - **Go** to 13 other worlds and moons, land on the ones with ground, and get out and walk around.
+- **Catch an asteroid.** The Tracking Dish spots them coming by. Grab one with the claw, or hook a winch to it and hang on.
+- **Put up a station or a base,** with rooms that fold out, reactors, and radiators to keep them cool. Your crew can move parts around by hand once they're outside.
 - **Run the place:** take jobs, hire a crew, research new parts, do science, and put up bigger buildings.
 - **Or don't.** Sandbox gives you every part and no bills.
+- **Skip to the trouble.** Eight missions start you partway into a mess and ask you to fix it.
 - **Learn it** in five lessons that walk you through building, reaching orbit and getting home.
 
 | | |
 |---|---|
 | ![Three engines lit on the way up](pictures/flying.jpg) | ![In orbit around Loam](pictures/orbit.jpg) |
 | ![Out for a walk on Whit, Loam's moon](pictures/whit.jpg) | ![Building a moon rocket in the Assembly Building](pictures/assembly.jpg) |
+| ![A station with its rooms folded out](pictures/station.jpg) | ![Hooked onto an asteroid](pictures/asteroid.jpg) |
 | ![Barnstar Field](pictures/site.jpg) | ![Planning a burn on the map](pictures/map.jpg) |
 
 ## Get it
